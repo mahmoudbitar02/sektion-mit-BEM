@@ -64,6 +64,14 @@ body {
 .items__product__description {
   color: black;
 }
+.items__product__oldprice {
+  color: red;
+  text-decoration: line-through;
+}
+.items__product__newprice {
+  color: black;
+  margin-right: 0.5rem;
+}
 .items__product:hover {
   box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
 }

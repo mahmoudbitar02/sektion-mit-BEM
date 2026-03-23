@@ -72,6 +72,16 @@ body {
     &__description {
       color: black;
     }
+
+    &__oldprice {
+      color: red;
+      text-decoration: line-through;
+    }
+
+    &__newprice {
+      color: black;
+      margin-right: 0.5rem;
+    }
   }
 
   &__product:hover {
