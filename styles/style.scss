@@ -1,9 +1,44 @@
 @use "variabels" as *;
+
+body {
+  background-color: lightgray;
+}
+
 .products {
   display: flex;
   justify-content: center;
   flex-direction: column;
   align-items: center;
+
+  &__title {
+    font-size: 3rem;
+  }
+
+  &__title::after {
+    content: "";
+    display: block;
+    width: 100%;
+    height: 2px;
+    background-color: $primary-color;
+    margin-top: 5px;
+  }
+
+  &__button {
+    margin-top: 1rem;
+    padding: 1rem 2rem;
+    font-size: 1rem;
+    border-radius: 0.5rem;
+    background-color: $secondary-color;
+    outline: none;
+    color: $text-color;
+    cursor: pointer;
+    transition: all 0.2s ease-out;
+  }
+
+  &__button:hover {
+    background-color: $text-color;
+    color: $secondary-color;
+  }
 }
 
 .items {
@@ -14,12 +49,14 @@
   gap: 1rem;
 
   &__product {
+    cursor: pointer;
     background-color: $bg-color;
     padding: 1rem;
     width: 20rem;
     border: 1px solid $border-color;
     border-radius: 2rem;
     text-align: center;
+    transition: box-shadow 0.2s ease-in-out;
 
     &__img {
       object-fit: cover;
@@ -36,8 +73,8 @@
       color: black;
     }
   }
-}
 
-img {
-  width: 200px;
+  &__product:hover {
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+  }
 }
