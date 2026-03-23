@@ -1,0 +1,40 @@
+.products {
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  align-items: center;
+}
+
+.items {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+.items__product {
+  background-color: #f5f7fa;
+  padding: 1rem;
+  width: 20rem;
+  border: 1px solid gray;
+  border-radius: 2rem;
+  text-align: center;
+}
+.items__product__img {
+  object-fit: cover;
+  width: 100%;
+  border-radius: 1rem;
+}
+.items__product__title {
+  font-size: 1.5rem;
+  color: #3498db;
+}
+.items__product__description {
+  color: black;
+}
+
+img {
+  width: 200px;
+}
+
+/*# sourceMappingURL=style.css.map */
