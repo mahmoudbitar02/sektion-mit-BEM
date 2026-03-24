@@ -52,6 +52,9 @@ body {
   text-align: center;
   transition: box-shadow 0.2s ease-in-out;
 }
+.items__product:hover {
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
 .items__product__img {
   object-fit: cover;
   width: 100%;
@@ -64,16 +67,15 @@ body {
 .items__product__description {
   color: black;
 }
-.items__product__oldprice {
-  color: red;
-  text-decoration: line-through;
-}
-.items__product__newprice {
+.items__product__price {
   color: black;
   margin-right: 0.5rem;
+  font-weight: 500;
+  font-size: 1.1rem;
 }
-.items__product:hover {
-  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+.items__product__price--old {
+  color: red;
+  text-decoration: line-through;
 }
 
 /*# sourceMappingURL=style.css.map */

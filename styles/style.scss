@@ -33,11 +33,11 @@ body {
     color: $text-color;
     cursor: pointer;
     transition: all 0.2s ease-out;
-  }
 
-  &__button:hover {
-    background-color: $text-color;
-    color: $secondary-color;
+    &:hover {
+      background-color: $text-color;
+      color: $secondary-color;
+    }
   }
 }
 
@@ -58,6 +58,10 @@ body {
     text-align: center;
     transition: box-shadow 0.2s ease-in-out;
 
+    &:hover {
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+    }
+
     &__img {
       object-fit: cover;
       width: 100%;
@@ -73,18 +77,16 @@ body {
       color: black;
     }
 
-    &__oldprice {
-      color: red;
-      text-decoration: line-through;
-    }
-
-    &__newprice {
+    &__price {
       color: black;
       margin-right: 0.5rem;
-    }
-  }
+      font-weight: 500;
+      font-size: 1.1rem;
 
-  &__product:hover {
-    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+      &--old {
+        color: red;
+        text-decoration: line-through;
+      }
+    }
   }
 }
